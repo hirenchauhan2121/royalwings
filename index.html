@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ROYAL WINGS — Embroidery & Printed T-Shirt Manufacturing</title>
+  <meta name="description" content="ROYAL WINGS - Premium embroidered shirts & printed T-shirts. Manufacturing, gallery, and process." />
+
+  <style>
+    /* ====== Simple reset & fonts ====== */
+    :root{
+      --bg:#0f1724;
+      --card:#0b1220;
+      --accent:#0ea5a4;
+      --muted:#94a3b8;
+      --glass: rgba(255,255,255,0.03);
+      --gold:#e6c07b;
+      --white: #f8fafc;
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      background:linear-gradient(180deg,#071124 0%, #0b1724 60%);
+      color:var(--white);
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.45;
+      padding:24px;
+    }
+
+    /* Container */
+    .wrap{
+      max-width:1100px;
+      margin:0 auto;
+    }
+
+    header{
+      display:flex;
+      align-items:center;
+      gap:16px;
+      margin-bottom:20px;
+    }
+    .logo{
+      width:86px;
+      height:86px;
+      background:linear-gradient(135deg,var(--gold),#fff2c6 60%);
+      border-radius:12px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      color:#0b1220;
+      font-weight:800;
+      font-size:20px;
+      box-shadow: 0 8px 30px rgba(0,0,0,0.6);
+      border:2px solid rgba(255,255,255,0.06);
+    }
+    h1{font-size:24px;margin:0}
+    .sub{color:var(--muted);font-size:13px}
+
+    /* hero */
+    .hero{
+      display:grid;
+      grid-template-columns: 1fr 380px;
+      gap:18px;
+      align-items:start;
+      margin-bottom:22px;
+    }
+    .card{
+      background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+      border-radius:12px;
+      padding:18px;
+      box-shadow: 0 6px 30px rgba(2,6,23,0.6);
+      border:1px solid rgba(255,255,255,0.03);
+    }
+    .cta-row{display:flex;gap:12px;margin-top:12px}
+    .btn{
+      padding:8px 12px;border-radius:8px;border:0;
+      cursor:pointer;font-weight:600;
+      background:var(--accent);color:#022;box-shadow:0 8px 18px rgba(14,165,164,0.12);
+    }
+    .btn.ghost{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--white)}
+
+    /* gallery */
+    .gallery{
+      display:grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap:12px;
+      margin-top:12px;
+    }
+    .media{
+      width:100%;height:220px;object-fit:cover;border-radius:10px;border:1px solid rgba(255,255,255,0.04);
+    }
+    .badge{
+      display:inline-block;padding:4px 8px;background:var(--glass);border-radius:999px;font-size:12px;color:var(--muted);
+    }
+
+    /* manufacturing timeline */
+    .timeline{margin-top:18px;display:flex;flex-direction:column;gap:10px}
+    .step{
+      display:flex;gap:12px;align-items:flex-start;
+    }
+    .step .dot{
+      width:12px;height:12px;border-radius:50%;background:linear-gradient(180deg,var(--accent),#3dd7d5);
+      margin-top:6px;flex:0 0 18px;
+    }
+    .step .content{background:rgba(255,255,255,0.02);padding:10px;border-radius:8px;flex:1;border:1px solid rgba(255,255,255,0.02)}
+    .process-title{font-weight:700;color:var(--gold)}
+
+    /* embroidery types row */
+    .types{display:flex;gap:10px;margin-top:12px;flex-wrap:wrap}
+    .type-card{background:linear-gradient(180deg,#071428,#061022);padding:10px;border-radius:8px;width:calc(33% - 8px);min-width:160px;border:1px solid rgba(255,255,255,0.03)}
+    .type-card img{width:100%;height:110px;object-fit:cover;border-radius:6px;margin-bottom:8px}
+
+    /* video */
+    .video-wrap{position:relative;padding-top:56.25%;border-radius:8px;overflow:hidden;border:1px solid rgba(255,255,255,0.03)}
+    .video-wrap iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+
+    footer{margin-top:26px;color:var(--muted);font-size:13px;text-align:center}
+    @media (max-width:980px){
+      .hero{grid-template-columns: 1fr}
+      .gallery{grid-template-columns: repeat(2,1fr)}
+    }
+    @media (max-width:640px){
+      .gallery{grid-template-columns: 1fr}
+      .type-card{width:100%}
+    }
+
+    /* small UI nicety */
+    .glass-label{padding:6px 10px;background:rgba(255,255,255,0.02);border-radius:8px;border:1px solid rgba(255,255,255,0.03);display:inline-block}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="logo">RW</div>
+      <div>
+        <h1>ROYAL WINGS</h1>
+        <div class="sub">Premium Embroidered Shirts & Printed T-Shirts — Manufacture · Embroidery · Finishing</div>
+      </div>
+    </header>
+
+    <section class="hero">
+      <!-- Left: overview + gallery -->
+      <div class="card">
+        <div style="display:flex;justify-content:space-between;align-items:center">
+          <div>
+            <div class="badge">Made in India · Ethically Manufactured</div>
+            <h2 style="margin-top:10px;margin-bottom:6px">Embroidery & Print — Collections</h2>
+            <div class="sub">Offering: Hand embroidery | Machine embroidery | Appliqué | Goldwork | 3D puff | Printed DTG & Screen Print</div>
+          </div>
+          <div style="text-align:right">
+            <div class="glass-label">ROYAL WINGS</div>
+            <div style="font-size:12px;color:var(--muted);margin-top:6px">Since 2025</div>
+          </div>
+        </div>
+
+        <!-- Gallery: sample photos for T-shirts and shirts -->
+        <div class="gallery" aria-hidden="false" style="margin-top:12px">
+          <!-- sample image sources: replace with your own images -->
+          <img class="media" src="https://source.unsplash.com/800x600/?embroidery,shirt" alt="Embroidery closeup">
+          <img class="media" src="https://source.unsplash.com/800x600/?t-shirt,printing" alt="Printed t-shirt">
+          <img class="media" src="https://source.unsplash.com/800x600/?shirt,brand,embroidered" alt="Shirt embroidered">
+          <img class="media" src="https://source.unsplash.com/800x600/?embroidery,thread" alt="Hand embroidery detail">
+          <img class="media" src="https://source.unsplash.com/800x600/?screen-printing,tshirt" alt="Screen printing process">
+          <img class="media" src="https://source.unsplash.com/800x600/?garment-factory,sewing" alt="Factory sewing line">
+        </div>
+
+        <div class="cta-row">
+          <button class="btn" onclick="openContact()">Request Quote</button>
+          <button class="btn ghost" onclick="downloadBrochure()">Download Spec Sheet</button>
+        </div>
+      </div>
+
+      <!-- Right: manufacturing process + video -->
+      <aside class="card">
+        <div style="display:flex;gap:10px;align-items:center;justify-content:space-between">
+          <div>
+            <div style="font-size:13px;color:var(--muted)">OUR PROCESS</div>
+            <div class="process-title">ROYAL WINGS — Manufacturing Flow</div>
+          </div>
+          <div style="text-align:right"><span class="badge">Custom & Bulk</span></div>
+        </div>
+
+        <div class="timeline" aria-hidden="false">
+          <div class="step">
+            <div class="dot"></div>
+            <div class="content"><strong>1. Design & Sampling</strong><div class="sub">AI-assisted mockups → physical sample → approval</div></div>
+          </div>
+          <div class="step">
+            <div class="dot"></div>
+            <div class="content"><strong>2. Fabric & Trims Sourcing</strong><div class="sub">Sustainable cotton, blends, threads, buttons</div></div>
+          </div>
+          <div class="step">
+            <div class="dot"></div>
+            <div class="content"><strong>3. Embroidery / Printing</strong><div class="sub">Multi-head machine embroidery, hand finishes, DTG & screen print</div></div>
+          </div>
+          <div class="step">
+            <div class="dot"></div>
+            <div class="content"><strong>4. Stitching & Quality Control</strong><div class="sub">Pattern cutting → stitching → strict QC</div></div>
+          </div>
+          <div class="step">
+            <div class="dot"></div>
+            <div class="content"><strong>5. Finishing & Packing</strong><div class="sub">Pressing, label, polybag, and custom packing</div></div>
+          </div>
+        </div>
+
+        <div style="margin-top:12px">
+          <div class="sub">Manufacturing demo video</div>
+          <div class="video-wrap" style="margin-top:8px">
+            <!-- Example YouTube embed (replace with your video) -->
+            <iframe src="https://www.youtube.com/embed/SM4ind62bfA" title="Embroidery process video" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+          </div>
+        </div>
+
+      </aside>
+    </section>
+
+    <!-- Embroidery types (showcases) -->
+    <section class="card" style="margin-bottom:12px">
+      <h3 style="margin-top:0">All Types of Embroidery Works — Samples</h3>
+      <div class="types" aria-hidden="false">
+        <div class="type-card">
+          <img src="https://source.unsplash.com/400x300/?hand-embroidery" alt="Hand embroidery">
+          <div style="font-weight:700">Hand Embroidery</div>
+          <div class="sub">Delicate, artisanal handwork for premium garments.</div>
+        </div>
+        <div class="type-card">
+          <img src="https://source.unsplash.com/400x300/?machine-embroidery" alt="Machine embroidery">
+          <div style="font-weight:700">Machine Embroidery</div>
+          <div class="sub">High-volume precision — logos, badges, patches.</div>
+        </div>
+        <div class="type-card">
+          <img src="https://source.unsplash.com/400x300/?3d-embroidery,puff" alt="3D puff embroidery">
+          <div style="font-weight:700">3D Puff</div>
+          <div class="sub">Raised embroidery for caps and premium logos.</div>
+        </div>
+        <div class="type-card">
+          <img src="https://source.unsplash.com/400x300/?applique,embroidery" alt="Appliqué">
+          <div style="font-weight:700">Appliqué</div>
+          <div class="sub">Fabric layers stitched for rich texture & contrast.</div>
+        </div>
+        <div class="type-card">
+          <img src="https://source.unsplash.com/400x300/?goldwork,embroidery" alt="Goldwork">
+          <div style="font-weight:700">Goldwork & Metallic</div>
+          <div class="sub">Metallic threads and premium finishes.</div>
+        </div>
+        <div class="type-card">
+          <img src="https://source.unsplash.com/400x300/?dtg-printing,tshirt" alt="Printed DTG">
+          <div style="font-weight:700">DTG & Screen Print</div>
+          <div class="sub">Vibrant prints, water-based or plastisol inks.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact / Quick spec -->
+    <section class="card">
+      <h3 style="margin-top:0">Get Started — ROYAL WINGS Manufacturing</h3>
+      <p class="sub">We handle bulk runs, private label, and small custom orders. Minimums and timelines vary by technique (ask for quote).</p>
+
+      <form id="contactForm" onsubmit="submitForm(event)" style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px">
+        <input type="text" id="name" placeholder="Your name" required style="padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:var(--white)">
+        <input type="email" id="email" placeholder="Email" required style="padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:var(--white)">
+        <input type="text" id="qty" placeholder="Estimated qty" style="padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:var(--white)">
+        <select id="service" style="padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:var(--white)">
+          <option value="embroidery">Embroidery (machine/hand)</option>
+          <option value="print">Printing (DTG/Screen)</option>
+          <option value="shirt">Shirt Manufacturing</option>
+          <option value="both">Both - Packaging & Labels</option>
+        </select>
+        <textarea id="notes" placeholder="Design notes / attach photo later" style="grid-column:1 / -1;padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:var(--white)"></textarea>
+        <button type="submit" class="btn" style="grid-column:1 / -1">Send Request</button>
+      </form>
+    </section>
+
+    <footer>
+      ROYAL WINGS · Embroidery & Printed T-Shirts · © <span id="year"></span> · <span style="color:var(--muted)">Built for demo. Swap images with your actual product photos.</span>
+    </footer>
+  </div>
+
+  <script>
+    // small interactions
+    document.getElementById('year').innerText = new Date().getFullYear();
+
+    function openContact(){
+      document.getElementById('name').focus();
+      window.scrollTo({top:document.body.scrollHeight, behavior:'smooth'});
+    }
+
+    function downloadBrochure(){
+      alert('Demo: Replace this with a real brochure download link (PDF).');
+    }
+
+    function submitForm(e){
+      e.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const service = document.getElementById('service').value;
+      // In production, send to your server or email service. For demo, show message:
+      alert(`Thanks ${name}! Your ${service} enquiry has been received. We will email: ${email}`);
+      e.target.reset();
+    }
+
+    // small image preload error fallback
+    document.querySelectorAll('img').forEach(img=>{
+      img.addEventListener('error', ()=> {
+        img.src = 'data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600"><rect fill="%230b1220" width="100%" height="100%"/><text x="50%" y="50%" fill="%2394a3b8" font-size="20" text-anchor="middle" alignment-baseline="middle">Replace with your product photo</text></svg>';
+      });
+    });
+  </script>
+</body>
+</html>
